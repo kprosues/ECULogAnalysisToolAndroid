@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.eculoganalysis.tool.MainActivityLayoutTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-23T03:37:45.941Z" hostname="DESKTOP-OEQ8KP9" time="8.86">
-  <properties/>
-  <testcase name="rendersPhoneLayoutWithCharts" classname="com.eculoganalysis.tool.MainActivityLayoutTest" time="8.274"/>
-  <testcase name="rendersTabletLayoutWithCharts" classname="com.eculoganalysis.tool.MainActivityLayoutTest" time="0.586"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
