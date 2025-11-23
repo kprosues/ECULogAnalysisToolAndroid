@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">ECU Log Analysis Tool</string>
+    <string name="action_open_file">Open Log File</string>
+    <string name="action_smoothing">Enable smoothing</string>
+    <string name="label_knock">Knock</string>
+    <string name="label_boost">Boost</string>
+    <string name="label_afr">AFR</string>
+    <string name="label_fuel_trim">ST Fuel Trim</string>
+    <string name="label_long_term_fuel_trim">LT Fuel Trim</string>
+    <string name="message_no_data">Load an ECU log to begin analysis.</string>
+    <string name="message_processing">Processing log file…</string>
+    <string name="label_progress_parsing">Parsing CSV file…</string>
+    <string name="label_progress_knock">Detecting knock events…</string>
+    <string name="label_progress_boost">Analyzing boost control…</string>
+    <string name="label_progress_afr">Analyzing AFR…</string>
+    <string name="label_progress_complete">Complete!</string>
+    <string name="label_progress_idle">Ready</string>
+    <string name="label_progress_starting">Starting…</string>
+    <string name="label_progress_stft">Analyzing short term fuel trim…</string>
+    <string name="label_progress_ltft">Analyzing long term fuel trim…</string>
+    <string name="label_progress_rendering">Rendering charts and tables…</string>
+    <string name="label_file_loaded">Loaded %1$s (%2$s)</string>
+    <string name="label_toolbar_file_info">%1$s (%2$s)</string>
+    <string name="warning_large_file">Large file detected: %1$s. Processing may take longer.</string>
+    <string name="label_unknown_file">No file loaded</string>
+    <string name="label_unknown_size">Unknown size</string>
+    <string name="label_search">Search events</string>
+    <string name="label_filter">Filter</string>
+    <string name="label_reset_zoom">Reset zoom</string>
+    <string name="label_show_throttle">Show throttle</string>
+    <string name="label_enable_smoothing">Enable data smoothing</string>
+    <string name="label_disable_smoothing">Disable data smoothing</string>
+    <string name="label_duration_seconds">%1$.2fs</string>
+    <string name="label_percent">%1$.2f%%</string>
+    <string name="label_value">%1$.2f</string>
+    <string name="error_invalid_file_type">Please select a CSV file (.csv)</string>
+    <string name="marker_time">Time %1$s</string>
+    <string name="marker_value_labelled">%1$s: %2$s</string>
+    <string name="marker_value_simple">Value %1$s</string>
+</resources>
+

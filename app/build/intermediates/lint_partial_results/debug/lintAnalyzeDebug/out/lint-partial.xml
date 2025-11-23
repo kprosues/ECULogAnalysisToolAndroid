@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.13.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.eculoganalysis.tool.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.md_theme_secondary"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="4"
+            column="12"
+            startOffset="130"
+            endLine="4"
+            endColumn="37"
+            endOffset="155"/>
+        <location id="R.drawable.ic_file_open"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/ic_file_open.xml"
+            line="2"
+            column="1"
+            startOffset="40"
+            endLine="10"
+            endColumn="10"
+            endOffset="487"/>
+        <location id="R.string.action_smoothing"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="4"
+            column="13"
+            startOffset="145"
+            endLine="4"
+            endColumn="36"
+            endOffset="168"/>
+        <location id="R.string.label_duration_seconds"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="33"
+            column="13"
+            startOffset="2057"
+            endLine="33"
+            endColumn="42"
+            endOffset="2086"/>
+        <location id="R.string.label_filter"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="28"
+            column="13"
+            startOffset="1738"
+            endLine="28"
+            endColumn="32"
+            endOffset="1757"/>
+        <location id="R.string.label_percent"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="34"
+            column="13"
+            startOffset="2117"
+            endLine="34"
+            endColumn="33"
+            endOffset="2137"/>
+        <location id="R.string.label_progress_parsing"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="12"
+            column="13"
+            startOffset="617"
+            endLine="12"
+            endColumn="42"
+            endOffset="646"/>
+        <location id="R.string.label_value"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="35"
+            column="13"
+            startOffset="2169"
+            endLine="35"
+            endColumn="31"
+            endOffset="2187"/>
+        <location id="R.string.message_processing"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="11"
+            column="13"
+            startOffset="548"
+            endLine="11"
+            endColumn="38"
+            endOffset="573"/>
+        <entry
+            name="model"
+            string="attr[colorSurfaceVariant(R),colorOutline(R),colorOnPrimaryContainer(E),actionBarSize(R),colorOnSurfaceVariant(R),colorOnSurface(R),colorSurface(R)],color[md_theme_background(U),md_theme_primary(U),md_theme_onPrimary(U),md_theme_secondary(D),severity_mild(U),severity_severe(U),boost_green(U),afr_yellow(U)],drawable[bg_chart_marker(U),ic_file_open(D),ic_launcher_background(U),ic_launcher_foreground(U)],id[root(U),appBar(D),toolbar(U),progressIndicator(U),progressMessage(U),nav_host_fragment(U),bottomNavigation(U),markerTime(U),markerValue(U),contentContainer(D),summaryTitle(U),summarySubtitle(U),summaryStatsContainer(D),statPrimaryLabel(U),statPrimaryValue(U),statSecondaryLabel(U),statSecondaryValue(U),statTertiaryLabel(U),statTertiaryValue(U),statQuaternaryLabel(U),statQuaternaryValue(U),extraToggle(U),resetZoomButton(U),chartPrimary(U),chartSecondary(U),chartTertiary(U),searchInputLayout(D),searchInput(U),eventsRecyclerView(U),fragmentProgress(U),eventTitle(U),eventSubtitle(U),eventDetails(U),knockAnalysisFragment(U),boostControlFragment(U),afrAnalysisFragment(U),shortTermFuelTrimFragment(U),longTermFuelTrimFragment(U),action_open_log(U),action_toggle_smoothing(U),nav_graph(D)],layout[activity_main(U),chart_marker_view(U),fragment_analysis(U),item_event(U)],menu[menu_bottom_navigation(U),menu_main(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],navigation[nav_graph(U)],string[app_name(U),label_progress_idle(U),appbar_scrolling_view_behavior(R),label_show_throttle(U),label_reset_zoom(U),label_search(U),label_knock(U),label_boost(U),label_afr(U),label_fuel_trim(U),label_long_term_fuel_trim(U),action_open_file(U),label_enable_smoothing(U),action_smoothing(D),message_no_data(U),message_processing(D),label_progress_parsing(D),label_progress_knock(U),label_progress_boost(U),label_progress_afr(U),label_progress_complete(U),label_progress_starting(U),label_progress_stft(U),label_progress_ltft(U),label_progress_rendering(U),label_file_loaded(U),label_toolbar_file_info(U),warning_large_file(U),label_unknown_file(U),label_unknown_size(U),label_filter(D),label_disable_smoothing(U),label_duration_seconds(D),label_percent(D),label_value(D),error_invalid_file_type(U),marker_time(U),marker_value_labelled(U),marker_value_simple(U)],style[Theme_EcuLogAnalysis(U),Widget_Material3_Toolbar_Surface(R),Widget_Material3_LinearProgressIndicator(R),TextAppearance_Material3_LabelSmall(R),Widget_Material3_BottomNavigationView(R),TextAppearance_Material3_BodySmall(R),TextAppearance_Material3_TitleLarge(R),TextAppearance_Material3_BodyMedium(R),TextAppearance_Material3_TitleMedium(R),Theme_Material3_DayNight_NoActionBar(R)],xml[data_extraction_rules(U),backup_rules(U)];f^0^1,10^2,11^7,12^8^9,3c^3^45^6d^6e^46^4^6f^47^44^40^70,3d^f^6f^4^71^5,3e^72^73^71^48^49^4a,3f^74^73^71,40^4b^4c^4d^4e^4f,41^50^51,42^11^12,43^11^12,44^34^4b^4c^4d^4e^4f,6c^75^8;;;"/>
+    </map>
+
+</incidents>

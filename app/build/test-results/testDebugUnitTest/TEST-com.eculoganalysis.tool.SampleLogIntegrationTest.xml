@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.eculoganalysis.tool.SampleLogIntegrationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-23T03:37:54.817Z" hostname="DESKTOP-OEQ8KP9" time="1.914">
+  <properties/>
+  <testcase name="afrSummaryMatchesSampleSnapshot" classname="com.eculoganalysis.tool.SampleLogIntegrationTest" time="0.67"/>
+  <testcase name="stftSummaryMatchesSampleSnapshot" classname="com.eculoganalysis.tool.SampleLogIntegrationTest" time="0.492"/>
+  <testcase name="knockSummaryMatchesSampleSnapshot" classname="com.eculoganalysis.tool.SampleLogIntegrationTest" time="0.251"/>
+  <testcase name="ltftSummaryMatchesSampleSnapshot" classname="com.eculoganalysis.tool.SampleLogIntegrationTest" time="0.248"/>
+  <testcase name="boostSummaryMatchesSampleSnapshot" classname="com.eculoganalysis.tool.SampleLogIntegrationTest" time="0.251"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

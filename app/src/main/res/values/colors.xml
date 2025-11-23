@@ -1,0 +1,11 @@
+<resources>
+    <color name="md_theme_primary">#006CFF</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_secondary">#0050A4</color>
+    <color name="md_theme_background">#10131A</color>
+    <color name="severity_mild">#FFC107</color>
+    <color name="severity_severe">#DC3545</color>
+    <color name="boost_green">#28A745</color>
+    <color name="afr_yellow">#FFB300</color>
+</resources>
+

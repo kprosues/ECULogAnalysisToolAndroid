@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/knockAnalysisFragment"
+        android:icon="@drawable/ic_explosion"
+        android:title="@string/label_knock" />
+    <item
+        android:id="@+id/boostControlFragment"
+        android:icon="@drawable/ic_wind"
+        android:title="@string/label_boost" />
+    <item
+        android:id="@+id/afrAnalysisFragment"
+        android:icon="@drawable/ic_scale"
+        android:title="@string/label_afr" />
+    <item
+        android:id="@+id/shortTermFuelTrimFragment"
+        android:icon="@drawable/ic_screwdriver"
+        android:title="@string/label_fuel_trim" />
+    <item
+        android:id="@+id/longTermFuelTrimFragment"
+        android:icon="@drawable/ic_wrench"
+        android:title="@string/label_long_term_fuel_trim" />
+</menu>
+
